@@ -1,0 +1,370 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+img {
+  vertical-align: middle;
+  height: auto;
+  max-width: 100%;
+}
+.main {
+  margin: 0 auto;
+  max-width: 1440px;
+  display: flex;
+}
+.right {
+  flex-grow: 1;
+}
+.korinmas1 {
+  text-align: center;
+  margin-left: 111px;
+  display: none;
+}
+.left-top {
+  background-color: #131313;
+  width: 108px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+  flex-shrink: 0;
+}
+.left-img {
+  width: 41px;
+  height: 41px;
+}
+.indi {
+  width: 50px;
+  height: 31px;
+}
+.header {
+  background-color: #131313;
+  color: white;
+}
+.header-h1 {
+  font-size: 48px;
+}
+.header-top-p {
+  font-size: 23px;
+  color: #747474;
+}
+.header-p {
+  font-size: 30px;
+}
+.header-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 47px;
+  gap: 27px;
+  background-image: url(./images/qora\ sariq\ fonli\ qiz.png);
+  background-size: cover;
+  background-position: center;
+}
+.header-top {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.header-mid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+.header-a {
+  border: 2px solid red;
+  color: red;
+  border-radius: 100px;
+  display: inline-block;
+  padding: 16px 26px;
+  text-decoration: none;
+}
+.mid-boxs {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 30px;
+  padding-left: 41px;
+  padding: 20px;
+}
+.mid-h2 {
+  color: white;
+  font-size: 18px;
+  padding-top: 81px;
+  padding-left: 41px;
+  padding-bottom: 50px;
+  background-color: #131313;
+}
+.mid--boxs {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #131313;
+}
+.kino {
+  color: white;
+  font-size: 18px;
+  padding-left: 41px;
+  padding-right: 1150px;
+  padding-bottom: 50px;
+  background-color: #131313;
+}
+.cv {
+  margin-bottom: 81px;
+}
+.bottom-bottom {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.bottom {
+  color: white;
+  background-color: #131313;
+  display: flex;
+  gap: 219px;
+  align-items: center;
+  justify-content: center;
+}
+.bottom-p {
+  font-size: 14px;
+}
+.hr {
+  width: 250px;
+}
+.bottom-img {
+  width: 500px;
+  height: 386px;
+}
+.bottom-left {
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+.bottom-p {
+  margin-bottom: 46px;
+  font-size: 18px;
+}
+.bottom-h2 {
+  font-size: 40px;
+}
+.your-p {
+  font-size: 18px;
+  margin-bottom: 7px;
+}
+.submit-a {
+  text-decoration: none;
+  color: white;
+  border-radius: 20px;
+  border: 2px solid white;
+  padding: 10px;
+}
+.bottom-none {
+  display: none;
+  background-color: #131313;
+  padding: 20px;
+}
+.fa-sistrix {
+  font-size: 20px;
+  color: white;
+}
+.fa-film {
+  font-size: 20px;
+  color: white;
+}
+.fa-star {
+  font-size: 20px;
+  color: white;
+}
+.fa-user {
+  font-size: 20px;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+  .left {
+  }
+  .main {
+    display: flex;
+  }
+
+  .header-right {
+    padding: 20px;
+    text-align: center;
+  }
+
+  .header-h1 {
+    font-size: 28px;
+  }
+
+  .header-p {
+    font-size: 16px;
+  }
+
+  .header-top-p {
+    font-size: 14px;
+  }
+
+  .korinmas1 {
+    display: block;
+    margin: 0;
+  }
+
+  .korinmas {
+    width: 100%;
+  }
+
+  .header-right {
+    background: none;
+  }
+
+  .mid-boxs {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 10px;
+  }
+  .mid-h2 {
+    padding-left: 10px;
+  }
+
+  .kino {
+    padding-left: 10px;
+    padding-right: 0;
+  }
+
+  .bottom {
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .bottom-img {
+    width: 100%;
+    height: auto;
+    display: none;
+  }
+
+  .bottom-left {
+    padding: 20px;
+    background-image: url(./images/bottom\ .png);
+    text-align: left;
+  }
+
+  .bottom-bottom {
+    flex-direction: column;
+  }
+
+  .hr {
+    width: 100%;
+  }
+}
+
+@media (max-width: 375px) {
+  body {
+    padding: 10px;
+  }
+
+  .left {
+    display: none;
+  }
+
+  .left-top {
+    display: none;
+  }
+
+  .main {
+    display: block;
+  }
+
+  .header-right {
+    padding: 15px;
+    text-align: left;
+  }
+
+  .header-h1 {
+    font-size: 22px;
+  }
+
+  .header-top-p {
+    font-size: 12px;
+  }
+
+  .header-p {
+    font-size: 14px;
+  }
+
+  .korinmas1 {
+    display: block;
+    margin: 0;
+  }
+
+  .korinmas {
+    width: 100%;
+  }
+
+  .header-right {
+    background: none;
+  }
+
+  .mid-boxs {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .mid-h2 {
+    font-size: 16px;
+    padding: 20px 10px;
+  }
+
+  .kino {
+    font-size: 16px;
+    padding: 10px;
+    padding-right: 0;
+  }
+
+  .bottom {
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+  }
+
+  .bottom-left {
+    padding: 15px;
+  }
+
+  .bottom-h2 {
+    font-size: 22px;
+  }
+
+  .bottom-p {
+    font-size: 14px;
+  }
+
+  .bottom-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .hr {
+    width: 100%;
+  }
+
+  .bottom-img {
+    width: 100%;
+    height: auto;
+  }
+
+  .bottt {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .bottom-none {
+    display: block;
+  }
+}
